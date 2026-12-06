@@ -2,7 +2,7 @@ name: Build Android APK
 on:
   workflow_dispatch:
   push:
-    branches: [ main, feature/touch-redesign ]
+    branches: [ main, feature/touch-redesign, feature/premium-library-reader ]
   pull_request:
     branches: [ main ]
 jobs:
