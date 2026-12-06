@@ -9,6 +9,9 @@ Native Android starter project for the AYN Thor.
 - Extracts JPG, JPEG, PNG, WEBP and GIF pages for offline reading.
 - Displays consecutive pages across the primary and secondary displays when a presentation display is available.
 - Right-to-left manga reading convention; D-pad left/right, Page Up/Down and L1/R1 page navigation.
+- Touch navigation on both panels: tap the right half or swipe left to advance; tap the left half or swipe right to go back.
+- Red-and-black reader interface, page progress slider, per-page bookmarks and saved reading position.
+- Volume keys turn pages; A imports a book and B toggles a bookmark.
 - Stores imported pages in the app's private files directory.
 
 ## Build
